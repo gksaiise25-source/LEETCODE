@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gksaiise25-source/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/gksaiise25-source/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/gksaiise25-source/leetcode/tree/master/0035-search-insert-position) |
+| [0075-sort-colors](https://github.com/gksaiise25-source/leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/gksaiise25-source/leetcode/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/gksaiise25-source/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/gksaiise25-source/leetcode/tree/master/0169-majority-element) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gksaiise25-source/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/gksaiise25-source/leetcode/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/gksaiise25-source/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/gksaiise25-source/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/gksaiise25-source/leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/gksaiise25-source/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/gksaiise25-source/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/gksaiise25-source/leetcode/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/gksaiise25-source/leetcode/tree/master/0414-third-maximum-number) |
@@ -273,4 +276,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/gksaiise25-source/leetcode/tree/master/0901-online-stock-span) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/gksaiise25-source/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/gksaiise25-source/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
