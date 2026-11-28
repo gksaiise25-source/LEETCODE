@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/gksaiise25-source/leetcode/tree/master/0622-design-circular-queue) |
 | [0706-design-hashmap](https://github.com/gksaiise25-source/leetcode/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/gksaiise25-source/leetcode/tree/master/0707-design-linked-list) |
+| [0901-online-stock-span](https://github.com/gksaiise25-source/leetcode/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/gksaiise25-source/leetcode/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/gksaiise25-source/leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/gksaiise25-source/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0901-online-stock-span](https://github.com/gksaiise25-source/leetcode/tree/master/0901-online-stock-span) |
 ## Binary Search
 |  |
 | ------- |
@@ -259,4 +261,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/gksaiise25-source/leetcode/tree/master/0706-design-hashmap) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/gksaiise25-source/leetcode/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/gksaiise25-source/leetcode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
