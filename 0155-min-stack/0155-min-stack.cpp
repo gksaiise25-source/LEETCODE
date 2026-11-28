@@ -2,41 +2,30 @@
 
 class MinStack {
 public:
-    vector<int> st;
-    vector<int> mn;
-    int topp;
-
+    stack<pair<int,int>> st;
     MinStack() {
-        topp = -1;
+        
     }
 
-    void push(int value) {
-        st.push_back(value);
-        topp++;
-
-        if (mn.empty() || value <= mn.back()) {
-            mn.push_back(value);
+    void push(int val) {
+        if(st.size() == 0){
+            st.push({val,val});
+        }else{
+            int mins = min(val , st.top().second);
+            st.push({val , mins});
         }
     }
 
     void pop() {
-        if (topp == -1) {
-            return;
-        }
-        if (st[topp] == mn.back()) {
-            mn.pop_back();
-        }
-
-        st.pop_back();
-        topp--;
+        st.pop();
     }
 
     int top() {
-        return st.back();
+        return st.top().first;
     }
 
     int getMin() {
-        return mn.back();
+        return st.top().second;
     }
 };
 
