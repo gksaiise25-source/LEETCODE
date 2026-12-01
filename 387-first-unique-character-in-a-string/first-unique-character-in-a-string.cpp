@@ -1,15 +1,17 @@
 class Solution {
 public:
     int firstUniqChar(string s) {
-        map<char,int> mp;
-        for(int i=0 ; i<s.length(); i++){
-            mp[s[i]]++;
-        }
-        for(int i=0 ; i<s.length(); i++){
-            if(mp[s[i]]==1){
-                return i;
+        unordered_map<char,int> m;
+        queue<int> q;
+        for(int i=0;i<s.size();i++){
+            if(m.find(s[i])==m.end()){
+                q.push(i);
+            }
+            m[s[i]]++;
+            while(q.size()>0 && m[s[q.front()]]>1){
+                q.pop();
             }
         }
-        return -1;
+        return q.empty() ? -1 : q.front();
     }
 };
