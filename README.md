@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/gksaiise25-source/leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/gksaiise25-source/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0128-longest-consecutive-sequence](https://github.com/gksaiise25-source/leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0134-gas-station](https://github.com/gksaiise25-source/leetcode/tree/master/0134-gas-station) |
 | [0169-majority-element](https://github.com/gksaiise25-source/leetcode/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/gksaiise25-source/leetcode/tree/master/0204-count-primes) |
 | [0239-sliding-window-maximum](https://github.com/gksaiise25-source/leetcode/tree/master/0239-sliding-window-maximum) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0134-gas-station](https://github.com/gksaiise25-source/leetcode/tree/master/0134-gas-station) |
 | [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/gksaiise25-source/leetcode/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/gksaiise25-source/leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 ## Simulation
