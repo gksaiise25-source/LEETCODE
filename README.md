@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/gksaiise25-source/leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/gksaiise25-source/leetcode/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/gksaiise25-source/leetcode/tree/master/0204-count-primes) |
 | [0326-power-of-three](https://github.com/gksaiise25-source/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/gksaiise25-source/leetcode/tree/master/0342-power-of-four) |
@@ -274,10 +275,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/gksaiise25-source/leetcode/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/gksaiise25-source/leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/gksaiise25-source/leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/gksaiise25-source/leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/gksaiise25-source/leetcode/tree/master/0509-fibonacci-number) |
 ## Newton's Method
 |  |
