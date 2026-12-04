@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/gksaiise25-source/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0622-design-circular-queue](https://github.com/gksaiise25-source/leetcode/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gksaiise25-source/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0705-design-hashset](https://github.com/gksaiise25-source/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/gksaiise25-source/leetcode/tree/master/0706-design-hashmap) |
 | [0977-squares-of-a-sorted-array](https://github.com/gksaiise25-source/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/gksaiise25-source/leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/gksaiise25-source/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/gksaiise25-source/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0622-design-circular-queue](https://github.com/gksaiise25-source/leetcode/tree/master/0622-design-circular-queue) |
+| [0705-design-hashset](https://github.com/gksaiise25-source/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/gksaiise25-source/leetcode/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/gksaiise25-source/leetcode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/gksaiise25-source/leetcode/tree/master/0876-middle-of-the-linked-list) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/gksaiise25-source/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/gksaiise25-source/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/gksaiise25-source/leetcode/tree/master/0622-design-circular-queue) |
+| [0705-design-hashset](https://github.com/gksaiise25-source/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/gksaiise25-source/leetcode/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/gksaiise25-source/leetcode/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/gksaiise25-source/leetcode/tree/master/0901-online-stock-span) |
@@ -101,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/gksaiise25-source/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/gksaiise25-source/leetcode/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/gksaiise25-source/leetcode/tree/master/0567-permutation-in-string) |
+| [0705-design-hashset](https://github.com/gksaiise25-source/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/gksaiise25-source/leetcode/tree/master/0706-design-hashmap) |
 | [1207-unique-number-of-occurrences](https://github.com/gksaiise25-source/leetcode/tree/master/1207-unique-number-of-occurrences) |
 ## Stack
@@ -307,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/gksaiise25-source/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/gksaiise25-source/leetcode/tree/master/0706-design-hashmap) |
 ## Monotonic Stack
 |  |
