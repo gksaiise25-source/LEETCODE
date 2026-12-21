@@ -11,6 +11,7 @@ class node{
         next = NULL;
      }
 
+
 }:
 
 class queue{
