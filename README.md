@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/gksaiise25-source/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/gksaiise25-source/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/gksaiise25-source/leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
+| [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/gksaiise25-source/leetcode/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2965-find-missing-and-repeated-values](https://github.com/gksaiise25-source/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Backtracking
 |  |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/gksaiise25-source/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/gksaiise25-source/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/gksaiise25-source/leetcode/tree/master/2278-percentage-of-letter-in-string) |
+| [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/gksaiise25-source/leetcode/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 ## Sorting
 |  |
 | ------- |
