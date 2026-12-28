@@ -1,14 +1,12 @@
 class Solution {
-    public boolean isAcronym(List<String> words, String s) {
-        if (words.size() != s.length()) {
-            return false;
+    public boolean isAcronym(List<String> w, String s) {
+        StringBuilder sb = new StringBuilder();
+        for (String x : w) {
+            sb.append(x.charAt(0));
         }
-        for (int i = 0; i < words.size(); i++) {
-
-            if (words.get(i).charAt(0) != s.charAt(i)) {
-                return false;
-            }
+        if (sb.toString().equals(s)) {
+            return true;
         }
-        return true;
+        return false;
     }
 }
