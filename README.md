@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/gksaiise25-source/leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/gksaiise25-source/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gksaiise25-source/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/gksaiise25-source/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/gksaiise25-source/leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2965-find-missing-and-repeated-values](https://github.com/gksaiise25-source/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Backtracking
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/gksaiise25-source/leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1796-second-largest-digit-in-a-string](https://github.com/gksaiise25-source/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/gksaiise25-source/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/gksaiise25-source/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/gksaiise25-source/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Stack
 |  |
