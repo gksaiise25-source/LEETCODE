@@ -13,6 +13,7 @@ public:
     }
 };
 
+
 class list {
     node* head;
     node* tail;
