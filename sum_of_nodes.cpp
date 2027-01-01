@@ -4,3 +4,4 @@ struct node {
    struct node* lchild;
    struct node* rchild;
 };
+   
